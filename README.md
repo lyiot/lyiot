@@ -1,84 +1,81 @@
 <a id="zh"></a>
 
-# GitHub 主页
+# 你好，我是工程师流云 (Liuyun) 👋
+
+> **保持好奇，不断进步。 · Stay curious, keep improving.**
 
 [中文](#zh) | [English](#english)
 
-[![GitHub](https://img.shields.io/badge/GitHub-cauzyx-181717?style=flat-square&logo=github)](https://github.com/cauzyx)
-[![Email](https://img.shields.io/badge/Email-cauzyx%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:cauzyx@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=cauzyx&style=flat-square&color=2563eb)](https://github.com/cauzyx)
+[![Website](https://img.shields.io/badge/Website-lyiot.cn-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://lyiot.cn)
+[![GitHub](https://img.shields.io/badge/GitHub-@lyiot-181717?style=flat-square&logo=github)](https://github.com/lyiot)
+[![Zephyr Docs](https://img.shields.io/badge/Zephyr%20中文文档-zephyr.lyiot.cn-0F766E?style=flat-square)](https://zephyr.lyiot.cn)
+[![Profile Views](https://komarev.com/ghpvc/?username=lyiot&style=flat-square&color=2563eb)](https://github.com/lyiot)
+
+---
 
 ## 关于我
 
-你好，我是 **ZhangYX**，GitHub ID 是 `cauzyx`。
+我是 **流云（Liuyun）**，嵌入式 / 软件工程师、独立开发者，**流云科技（LYIOT）** 创始人。
 
-我关注工程实践、代码能力和知识整理。相比堆砌工具，我更喜欢把问题拆清楚，把资料整理好，把重复工作自动化，让日常工作变得更稳定、更顺手。
+相比堆砌工具，我更喜欢把工程问题拆清楚、把文档整理透、把重复工作自动化，做出稳定顺手的软硬件工具。平时也在 B 站等平台以 **「工程师流云」** 分享嵌入式开发、AI 与硬件实战。
 
-## 当前方向
+## 在做的项目
 
-![工程实践](https://img.shields.io/badge/工程实践-2563EB?style=flat-square)
-![数据分析](https://img.shields.io/badge/数据分析-0F766E?style=flat-square)
-![知识整理](https://img.shields.io/badge/知识整理-7C3AED?style=flat-square)
-![自动化](https://img.shields.io/badge/自动化-EA580C?style=flat-square)
-
-- 持续整理项目资料和学习笔记，让知识更容易检索和复用
-- 练习 C/C++、Python 与数据分析相关的工程能力
-- 探索更顺手的自动化工作流，减少重复劳动
+| 项目 | 定位 | 链接 |
+| :--- | :--- | :--- |
+| **LY-Link** | USB 调试器与离线烧录器（CMSIS-DAP / UART / RTT / WebUSB） | [lyiot.cn](https://lyiot.cn) |
+| **CommDesk** | 通用串口 / 蓝牙 / 网络通信调试工作台（Tauri + Rust + 脚本与协议设计器） | [commdesk-releases](https://github.com/lyiot/commdesk-releases) |
+| **Zephyr 中文文档** | Zephyr RTOS 稳定版中文文档镜像与工程化翻译维护 | [zephyr-doc](https://github.com/lyiot/zephyr-doc) · [在线阅读](https://zephyr.lyiot.cn) |
+| **Linux 桌面效率补丁** | Ubuntu 26.04 钉钉 Wayland 屏幕共享与会议引擎兼容补丁等日常工具 | [dingtalk-ubuntu-wayland-compat](https://github.com/lyiot/dingtalk-ubuntu-wayland-compat) |
 
 ## 技术栈
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![Embedded](https://img.shields.io/badge/Embedded%20%2F%20RTOS-0F766E?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-## GitHub 概览
+## 找到我
 
-![Public Repositories](https://img.shields.io/badge/Public%20Repos-1-2563EB?style=flat-square&logo=github)
-![Focus](https://img.shields.io/badge/Focus-C%20%7C%20C++%20%7C%20Python-00599C?style=flat-square)
-![Profile](https://img.shields.io/badge/Profile-Active-16A34A?style=flat-square)
-
-## 联系方式
-
-- GitHub: [@cauzyx](https://github.com/cauzyx)
-- Email: [cauzyx@gmail.com](mailto:cauzyx@gmail.com)
-
-> 路虽远，行则将至；事虽难，做则必成。
+- 官网：[lyiot.cn](https://lyiot.cn)
+- GitHub：[@lyiot](https://github.com/lyiot)
+- B 站 / 自媒体：**工程师流云**
 
 ---
 
 <a id="english"></a>
 
-# English Profile
+# Hi, I'm Liuyun (LYIOT) 👋
+
+> **Stay curious, keep improving.**
 
 [中文](#zh) | [English](#english)
 
-Hi, I'm **ZhangYX**, also known as `cauzyx` on GitHub.
+I'm **Liuyun**, an embedded & software engineer, independent developer, and founder of **Liuyun Tech (LYIOT)**.
 
-I focus on engineering practice, practical coding skills, data analysis, automation, and reusable documentation. I like making complex work clearer and turning repeated tasks into smoother workflows.
+I build lightweight IoT hardware and practical engineering tools, focusing on breaking down complex problems clearly and automating repetitive workflows.
 
-## Focus
+## Featured Projects
 
-- Organizing project materials and study notes so knowledge is easier to search and reuse
-- Strengthening practical engineering skills with C/C++, Python, and data analysis
-- Exploring automation workflows that make everyday work clearer and faster
+- **LY-Link** — Compact USB debugger & offline flasher (CMSIS-DAP / UART / RTT / WebUSB) · [lyiot.cn](https://lyiot.cn)
+- **CommDesk** — Cross-platform serial / BLE / network debugging workbench (Tauri + Rust) · [commdesk-releases](https://github.com/lyiot/commdesk-releases)
+- **Zephyr Chinese Docs** — Maintained Chinese documentation for stable Zephyr RTOS releases · [zephyr-doc](https://github.com/lyiot/zephyr-doc) · [zephyr.lyiot.cn](https://zephyr.lyiot.cn)
+- **Linux Desktop Utilities** — Practical fixes such as [dingtalk-ubuntu-wayland-compat](https://github.com/lyiot/dingtalk-ubuntu-wayland-compat)
 
 ## Stack
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![Embedded](https://img.shields.io/badge/Embedded%20%2F%20RTOS-0F766E?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-## Contact
+## Links
 
-- GitHub: [@cauzyx](https://github.com/cauzyx)
-- Email: [cauzyx@gmail.com](mailto:cauzyx@gmail.com)
-
-> A long road becomes reachable by walking; a hard task becomes possible by doing.
+- Website: [lyiot.cn](https://lyiot.cn)
+- GitHub: [@lyiot](https://github.com/lyiot)
