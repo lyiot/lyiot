@@ -15,7 +15,7 @@
 
 ## 关于我
 
-我是 **流云（Liuyun）**，嵌入式 / 软件工程师、独立开发者，**流云科技（LYIOT）** 创始人。
+我是 **流云（Liuyun）**，嵌入式 / 软件工程师、独立开发者。
 
 相比堆砌工具，我更喜欢把工程问题拆清楚、把文档整理透、把重复工作自动化，做出稳定顺手的软硬件工具。平时也在 B 站等平台以 **「工程师流云」** 分享嵌入式开发、AI 与硬件实战。
 
@@ -40,7 +40,7 @@
 
 ## 找到我
 
-- 官网：[lyiot.cn](https://lyiot.cn)
+- 网站：[lyiot.cn](https://lyiot.cn)
 - GitHub：[@lyiot](https://github.com/lyiot)
 - B 站 / 自媒体：**工程师流云**
 
@@ -48,13 +48,13 @@
 
 <a id="english"></a>
 
-# Hi, I'm Liuyun (LYIOT) 👋
+# Hi, I'm Liuyun 👋
 
 > **Stay curious, keep improving.**
 
 [中文](#zh) | [English](#english)
 
-I'm **Liuyun**, an embedded & software engineer, independent developer, and founder of **Liuyun Tech (LYIOT)**.
+I'm **Liuyun**, an embedded & software engineer and independent developer.
 
 I build lightweight IoT hardware and practical engineering tools, focusing on breaking down complex problems clearly and automating repetitive workflows.
 
