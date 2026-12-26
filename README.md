@@ -25,7 +25,7 @@
 | :--- | :--- | :--- |
 | **LY-Link** | USB 调试器与离线烧录器（CMSIS-DAP / UART / RTT / WebUSB） | [lyiot.cn](https://lyiot.cn) |
 | **CommDesk** | 通用串口 / 蓝牙 / 网络通信调试工作台（Tauri + Rust + 脚本与协议设计器） | [commdesk-releases](https://github.com/lyiot/commdesk-releases) |
-| **Zephyr 中文文档** | Zephyr RTOS 稳定版中文文档镜像与工程化翻译维护 | [zephyr-doc](https://github.com/lyiot/zephyr-doc) · [在线阅读](https://zephyr.lyiot.cn) |
+| **Zephyr 中文文档** | Zephyr RTOS 稳定版中文文档镜像与工程化翻译维护 | [zephyr-doc-zh](https://github.com/lyiot/zephyr-doc-zh) · [在线阅读](https://zephyr.lyiot.cn) |
 
 ## 技术栈
 
@@ -61,7 +61,7 @@ I build lightweight IoT hardware and practical engineering tools, focusing on br
 
 - **LY-Link** — Compact USB debugger & offline flasher (CMSIS-DAP / UART / RTT / WebUSB) · [lyiot.cn](https://lyiot.cn)
 - **CommDesk** — Cross-platform serial / BLE / network debugging workbench (Tauri + Rust) · [commdesk-releases](https://github.com/lyiot/commdesk-releases)
-- **Zephyr Chinese Docs** — Maintained Chinese documentation for stable Zephyr RTOS releases · [zephyr-doc](https://github.com/lyiot/zephyr-doc) · [zephyr.lyiot.cn](https://zephyr.lyiot.cn)
+- **Zephyr Chinese Docs** — Maintained Chinese documentation for stable Zephyr RTOS releases · [zephyr-doc-zh](https://github.com/lyiot/zephyr-doc-zh) · [zephyr.lyiot.cn](https://zephyr.lyiot.cn)
 
 ## Stack
 
